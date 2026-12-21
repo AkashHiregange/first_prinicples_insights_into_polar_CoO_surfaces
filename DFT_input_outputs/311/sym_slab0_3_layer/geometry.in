@@ -1,0 +1,35 @@
+#=======================================================
+# FHI-aims file: C:\Users\akash\OneDrive - Cardiff University\Desktop\FT crystals data\archer2\Surface_calculations\rSCAN\CoO_RS\AFM_new\311\sym_slab0_6_layer\geometry.in
+# Created using the Atomic Simulation Environment (ASE)
+# Sun Jul 27 15:29:52 2025
+#=======================================================
+lattice_vector 2.9766538260268018 0.0000000000000000 0.0000000000000002 
+lattice_vector 1.4865339601502461 4.9439832408008835 0.0000000000000003 
+lattice_vector 0.0000000000000000 0.0000000000000000 99.7972585800072665 
+atom 3.2387181325599146 4.7865328791417454 67.3078243991121496 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom 1.7603409825122467 5.2119767443428975 69.8667284652661777 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom 3.2346397275086303 2.1018193261407374 66.0283723660351285 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom 1.7562625774609506 2.5272631913418837 68.5872764321891566 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom 3.2545392534400879 2.9527070565430256 71.1461804983431847 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom 3.2308060817537081 5.7034444480843396 65.3886457097706000 O
+    initial_charge        -2.000000
+atom 1.7524289317060369 6.1288883132854783 67.9475497759246139 O
+    initial_charge        -2.000000
+atom 1.7641716475349125 1.6103489376857389 70.5064538420786704 O
+    initial_charge        -2.000000
+atom 1.7483505266547528 3.4441747602844681 66.6680977428476069 O
+    initial_charge        -2.000000
+atom 3.2466272026338787 3.8696186254856104 69.2270018090016634 O
+    initial_charge        -2.000000
+atom 1.7682500525862077 4.2950624906867496 71.7859058751556915 O
+    initial_charge        -2.000000

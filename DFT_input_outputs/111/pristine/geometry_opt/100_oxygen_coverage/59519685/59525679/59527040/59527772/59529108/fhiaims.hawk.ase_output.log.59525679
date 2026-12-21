@@ -1,0 +1,31 @@
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 16:57:41  -242860.331445        0.1221
+BFGS:    1 17:46:03  -242860.331794        0.1032
+BFGS:    2 18:28:18  -242860.333073        0.0377
+BFGS:    3 19:32:55  -242860.332380        0.0338
+BFGS:    4 20:14:40  -242860.333191        0.0535
+BFGS:    5 21:10:26  -242860.333358        0.0379
+BFGS:    6 21:48:21  -242860.333535        0.0274
+BFGS:    7 22:32:51  -242860.333853        0.0316
+          | Total time for total energy evaluation      :        7.605 s           4.001 s
+          | Total time NSC force correction             :        1.529 s           1.533 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:       98.769 MB (on task 109 after allocating d_wave)
+          |   Maximum:      103.265 MB (on task  10 after allocating d_wave)
+          |   Average:      100.970 MB
+          | Largest tracked array allocation:
+          |   Minimum:       18.333 MB (hamiltonian on task   0)
+          |   Maximum:       18.333 MB (hamiltonian on task   0)
+          |   Average:       18.333 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 

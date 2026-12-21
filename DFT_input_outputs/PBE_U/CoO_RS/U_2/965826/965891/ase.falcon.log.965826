@@ -1,0 +1,29 @@
+
+real	14m24.853s
+user	0m0.093s
+sys	0m0.357s
+Set PMI library path to  /usr/lib64/libpmi.so
+There could be vacuum in these axes ['x' 'y'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 12:58:40   -80242.765499        0.2423
+
+real	5m24.641s
+user	0m0.054s
+sys	0m0.136s
+BFGS:    1 13:04:05   -80242.765962        0.1554
+
+real	5m39.547s
+user	0m0.037s
+sys	0m0.161s
+BFGS:    2 13:09:44   -80242.766165        0.0295
+
+real	5m15.538s
+user	0m0.054s
+sys	0m0.134s
+BFGS:    3 13:15:00   -80242.766177        0.0061
+/shared/home1/c.c22076025/venv_rome/lib/python3.11/site-packages/ase/utils/__init__.py:62: FutureWarning: Please use atoms.cell.cellpar() instead
+  warnings.warn(warning)
+ Total energy: -80242.7661774317
+ Cell Volume: 38.94604358875447
+ Cell parameters: [ 5.21913985  5.21917757  5.20952092 33.68179879 33.6793158  33.7746379 ]

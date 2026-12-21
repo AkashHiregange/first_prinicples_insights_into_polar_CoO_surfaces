@@ -1,0 +1,20 @@
+          | Total time for Hartree multipole update     :        3.449 s           3.631 s
+          | Total time for Hartree multipole sum        :      275.247 s         275.401 s
+          | Total time for total energy evaluation      :        4.350 s           3.731 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:       80.274 MB (on task  26 after allocating wave)
+          |   Maximum:       84.775 MB (on task   3 after allocating wave)
+          |   Average:       81.597 MB
+          | Largest tracked array allocation:
+          |   Minimum:       24.549 MB (hamiltonian on task   0)
+          |   Maximum:       24.549 MB (hamiltonian on task   0)
+          |   Average:       24.549 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.

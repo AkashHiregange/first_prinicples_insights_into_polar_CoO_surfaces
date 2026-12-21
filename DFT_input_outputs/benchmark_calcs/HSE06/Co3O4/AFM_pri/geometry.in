@@ -1,0 +1,34 @@
+lattice_vector 0.000000 4.032500 4.032500
+lattice_vector 4.032500 0.000000 4.032500
+lattice_vector 4.032500 4.032500 0.000000
+
+atom 5.040625 5.040625 5.040625 Co
+    initial_charge +3
+atom 5.040625 3.024375 3.024375 Co
+    initial_charge +3
+atom 3.024375 3.024375 5.040625 Co
+    initial_charge +3
+atom 3.024375 5.040625 3.024375 Co
+    initial_charge +3
+atom 3.129220 3.129220 3.129220 O
+    initial_charge -2
+atom 6.952030 5.145470 5.145470 O
+    initial_charge -2
+atom 4.935780 4.935780 3.129220 O
+    initial_charge -2
+atom 5.145470 6.952030 5.145470 O
+    initial_charge -2
+atom 3.129220 4.935780 4.935780 O
+    initial_charge -2
+atom 5.145470 5.145470 6.952030 O
+    initial_charge -2
+atom 4.935780 3.129220 4.935780 O
+    initial_charge -2
+atom 6.952030 6.952030 6.952030 O
+    initial_charge -2
+atom 0.000000 0.000000 0.000000 Co
+    initial_moment -3
+    initial_charge +2
+atom 2.016250 2.016250 2.016250 Co
+    initial_moment +3
+    initial_charge +2

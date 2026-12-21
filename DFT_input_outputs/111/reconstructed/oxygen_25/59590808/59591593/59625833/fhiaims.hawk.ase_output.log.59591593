@@ -1,0 +1,40 @@
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 08:38:10  -959139.807698        2.6943
+BFGS:    1 09:01:56  -959139.983174        2.2950
+BFGS:    2 09:38:37  -959140.309374        1.6988
+BFGS:    3 10:15:29  -959140.378011        0.7853
+BFGS:    4 10:46:43  -959140.417503        0.7167
+BFGS:    5 11:16:07  -959140.554591        0.5178
+BFGS:    6 12:05:09  -959140.573823        0.2823
+BFGS:    7 12:34:50  -959140.582648        0.2190
+BFGS:    8 13:34:01  -959140.601338        0.2442
+BFGS:    9 14:59:57  -959140.605553        0.2040
+BFGS:   10 15:40:57  -959140.611589        0.1918
+BFGS:   11 16:56:10  -959140.616693        0.1843
+BFGS:   12 20:04:01  -959140.621257        0.1622
+BFGS:   13 20:38:20  -959140.623973        0.1319
+BFGS:   14 21:05:26  -959140.626614        0.1743
+BFGS:   15 21:50:57  -959140.630271        0.2366
+BFGS:   16 22:22:02  -959140.634694        0.2527
+          | Total time NSC force correction             :        4.118 s           4.130 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+          | Total time for matrix I/O                   :       50.719 s          63.029 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:      193.839 MB (on task   4 after allocating temp_ham_ovlp)
+          |   Maximum:      200.323 MB (on task  15 after allocating temp_ham_ovlp)
+          |   Average:      195.553 MB
+          | Largest tracked array allocation:
+          |   Minimum:       64.802 MB (hamiltonian on task   0)
+          |   Maximum:       64.802 MB (hamiltonian on task   0)
+          |   Average:       64.802 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 

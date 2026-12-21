@@ -1,0 +1,49 @@
+WARNING: You are not using all the CPUs on the requested nodes.
+         Check if you are accidentally underpopulating the nodes.
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 15:22:42  -963249.764107        0.1764
+BFGS:    1 17:53:01  -963249.765821        0.1619
+BFGS:    2 20:49:10  -963249.770926        0.0731
+BFGS:    3 23:25:43  -963249.771339        0.0735
+BFGS:    4 02:23:33  -963249.772746        0.0582
+BFGS:    5 04:21:48  -963249.773000        0.0585
+BFGS:    6 06:06:37  -963249.773803        0.0531
+BFGS:    7 07:21:39  -963249.774238        0.0546
+BFGS:    8 10:39:08  -963249.774516        0.0393
+BFGS:    9 13:14:05  -963249.774655        0.0361
+BFGS:   10 15:46:58  -963249.774826        0.0325
+BFGS:   11 18:14:39  -963249.775003        0.0301
+BFGS:   12 20:39:33  -963249.775153        0.0325
+BFGS:   13 22:35:54  -963249.775277        0.0364
+BFGS:   14 00:43:23  -963249.775420        0.0352
+BFGS:   15 02:39:01  -963249.775605        0.0384
+BFGS:   16 04:23:19  -963249.775802        0.0336
+BFGS:   17 06:20:51  -963249.775972        0.0363
+BFGS:   18 09:07:56  -963249.776124        0.0298
+BFGS:   19 10:53:33  -963249.776284        0.0210
+BFGS:   20 13:01:25  -963249.776454        0.0263
+BFGS:   21 16:23:09  -963249.776617        0.0240
+BFGS:   22 18:32:03  -963249.776775        0.0272
+BFGS:   23 21:20:06  -963249.776948        0.0314
+          | Total time for total energy evaluation      :       10.301 s           6.547 s
+          | Total time NSC force correction             :        0.737 s           0.790 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:      220.875 MB (on task 281 after allocating temp_ham_ovlp)
+          |   Maximum:      224.021 MB (on task 202 after allocating temp_ham_ovlp)
+          |   Average:      222.608 MB
+          | Largest tracked array allocation:
+          |   Minimum:       77.158 MB (hamiltonian on task   0)
+          |   Maximum:       77.158 MB (hamiltonian on task   0)
+          |   Average:       77.158 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 

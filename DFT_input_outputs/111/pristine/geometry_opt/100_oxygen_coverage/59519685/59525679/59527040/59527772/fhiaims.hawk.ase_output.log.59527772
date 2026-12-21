@@ -1,0 +1,39 @@
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 18:08:35  -242860.333879        0.0246
+BFGS:    1 18:47:53  -242860.333900        0.0204
+BFGS:    2 20:05:44  -242860.340201        0.0390
+BFGS:    3 20:44:44  -242860.334096        0.0466
+BFGS:    4 21:22:29  -242860.334253        0.0413
+BFGS:    5 22:48:16  -242860.340838        0.0464
+BFGS:    6 00:02:30  -242860.255030        0.0381
+BFGS:    7 00:33:02  -242860.334844        0.0226
+BFGS:    8 01:02:12  -242860.334953        0.0200
+BFGS:    9 01:38:43  -242860.334973        0.0136
+BFGS:   10 02:23:05  -242860.255259        0.0129
+BFGS:   11 03:48:30  -242860.255265        0.0147
+BFGS:   12 05:29:53  -242860.341238        0.0242
+BFGS:   13 06:18:30  -242860.335068        0.0247
+BFGS:   14 06:55:37  -242860.335090        0.0180
+BFGS:   15 08:12:30  -242860.255347        0.0110
+          | Total time for total energy evaluation      :        7.717 s           4.237 s
+          | Total time NSC force correction             :        1.505 s           1.653 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:       98.866 MB (on task 118 after allocating d_wave)
+          |   Maximum:      104.219 MB (on task  44 after allocating d_wave)
+          |   Average:      101.386 MB
+          | Largest tracked array allocation:
+          |   Minimum:       18.350 MB (hamiltonian on task   0)
+          |   Maximum:       18.350 MB (hamiltonian on task   0)
+          |   Average:       18.350 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 

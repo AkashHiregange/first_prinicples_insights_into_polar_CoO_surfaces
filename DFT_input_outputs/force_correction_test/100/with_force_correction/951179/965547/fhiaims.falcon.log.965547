@@ -1,0 +1,115 @@
+
+real	122m20.674s
+user	0m0.132s
+sys	0m0.856s
+Set PMI library path to  /usr/lib64/libpmi.so
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 12:56:40  -963249.775369        0.0348
+
+real	110m4.547s
+user	0m0.129s
+sys	0m0.773s
+BFGS:    1 14:46:45  -963249.775452        0.0292
+
+real	122m46.437s
+user	0m0.145s
+sys	0m0.870s
+BFGS:    2 16:49:31  -963249.775683        0.0202
+
+real	137m57.413s
+user	0m0.187s
+sys	0m0.980s
+BFGS:    3 19:07:29  -963249.775729        0.0214
+
+real	137m7.561s
+user	0m0.134s
+sys	0m0.962s
+BFGS:    4 21:24:37  -963249.775971        0.0219
+
+real	113m28.787s
+user	0m0.125s
+sys	0m0.739s
+BFGS:    5 23:18:06  -963249.776038        0.0302
+
+real	158m49.105s
+user	0m0.208s
+sys	0m1.152s
+BFGS:    6 01:56:55  -963249.776153        0.0343
+
+real	138m52.173s
+user	0m0.130s
+sys	0m1.092s
+BFGS:    7 04:15:47  -963249.776273        0.0299
+
+real	152m40.982s
+user	0m0.129s
+sys	0m1.051s
+BFGS:    8 06:48:28  -963249.776417        0.0220
+
+real	137m50.527s
+user	0m0.159s
+sys	0m1.044s
+BFGS:    9 09:06:19  -963249.776505        0.0195
+
+real	159m17.902s
+user	0m0.187s
+sys	0m1.145s
+BFGS:   10 11:45:37  -963249.776565        0.0237
+
+real	177m49.149s
+user	0m0.243s
+sys	0m0.969s
+BFGS:   11 14:43:28  -963249.776630        0.0241
+
+real	170m5.864s
+user	0m0.224s
+sys	0m0.859s
+BFGS:   12 17:33:34  -963249.776706        0.0209
+
+real	194m43.773s
+user	0m0.258s
+sys	0m0.825s
+BFGS:   13 20:48:18  -963249.776780        0.0248
+
+real	111m10.562s
+user	0m0.181s
+sys	0m0.631s
+BFGS:   14 22:39:29  -963249.776839        0.0253
+
+real	127m49.446s
+user	0m0.181s
+sys	0m0.611s
+BFGS:   15 00:47:19  -963249.776906        0.0200
+
+real	173m12.646s
+user	0m0.265s
+sys	0m0.935s
+BFGS:   16 03:40:31  -963249.776991        0.0231
+
+real	207m32.700s
+user	0m0.281s
+sys	0m1.156s
+BFGS:   17 07:08:04  -963249.777101        0.0224
+
+real	220m1.345s
+user	0m0.229s
+sys	0m1.594s
+BFGS:   18 10:48:06  -963249.777160        0.0181
+
+real	119m38.415s
+user	0m0.158s
+sys	0m0.851s
+BFGS:   19 12:47:44  -963249.777184        0.0124
+
+real	104m7.069s
+user	0m0.125s
+sys	0m0.698s
+BFGS:   20 14:31:52  -963249.777196        0.0111
+
+real	243m34.567s
+user	0m0.305s
+sys	0m1.431s
+BFGS:   21 18:35:26  -963249.777205        0.0085
+Energy with force correction: -963249.777204864

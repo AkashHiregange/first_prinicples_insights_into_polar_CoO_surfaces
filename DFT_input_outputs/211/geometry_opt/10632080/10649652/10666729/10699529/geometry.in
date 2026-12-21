@@ -1,0 +1,152 @@
+#=======================================================
+# FHI-aims file: ./geometry.in
+# Created using the Atomic Simulation Environment (ASE)
+# Tue Aug 26 08:47:46 2025
+#=======================================================
+lattice_vector 2.9766538260268018 0.0000000000000000 0.0000000000000002 
+lattice_vector -0.0153286215551997 14.6319992151913816 0.0000000000000009 
+lattice_vector 0.0000000000000000 0.0000000000000000 49.5111432572934049 
+atom_frac -0.0609655511813919 0.8102332117002390 0.4912656124391657 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac -0.0565221833486761 1.1409581721192710 0.4214127251706413 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac 0.4423186192237181 0.3082904740176796 0.4388815352187537 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac -0.0587438672650330 0.4755956919097549 0.4563391688049034 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac 0.4400969353073620 0.6429279938081635 0.4738079788530158 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac 0.4445403031400771 0.9736529542271953 0.4039550915844913 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac -0.0624251399628279 0.4850255600680024 0.5656058189778596 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac 0.4392597591612569 0.6510611888610268 0.5804619325676214 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac 0.4387333542027227 0.9772064587126658 0.5091968033514753 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac -0.0636985177541495 0.8100645618560265 0.5894131569801059 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac -0.0611340658126706 1.1398535662047378 0.5264125000845125 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac 0.4380305573617830 0.3141183435783630 0.5415446153623622 Co
+    initial_charge         2.000000
+    initial_moment        -2.600000
+atom_frac -0.0587438672650332 0.9755956919097553 0.4563391688049034 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac 0.4445403031400756 0.4736529542271953 0.4039550915844914 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac 0.4400969353073605 1.1429279938081636 0.4738079788530160 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac -0.0565221833486761 0.6409581721192710 0.4214127251706409 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac -0.0609655511813907 0.3102332117002388 0.4912656124391654 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac 0.4423186192237190 0.8082904740176794 0.4388815352187538 Co
+    constrain_relaxation .true.
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac -0.0611343892526569 0.6398532003027275 0.5264123372427919 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac -0.0636984799349443 0.3100680654158606 0.5894142899605088 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac 0.4380305744872265 0.8141167879772618 0.5415442410828158 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac -0.0624251669526332 0.9850267339862905 0.5656061774188499 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac 0.4387331968399041 0.4772072958664746 0.5091964221631969 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac 0.4392600075391793 1.1510646188640550 0.5804619280961107 Co
+    initial_charge         2.000000
+    initial_moment         2.600000
+atom_frac 0.4423679769148281 1.0582770973769930 0.4388759120613286 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac -0.0587922227344608 0.2256092339129215 0.4563447570358847 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac -0.0565705388181028 0.3909717141224378 0.4214183134016227 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac -0.0610139066508173 1.0602467537034055 0.4912712006701472 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac 0.4445896608311858 0.2236395775865092 0.4039494684270664 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac 0.4401462929984721 0.8929146171674773 0.4738023556955910 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac 0.4423679769148292 0.5582770973769932 0.4388759120613286 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac -0.0587922227344599 0.7256092339129216 0.4563447570358847 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac -0.0610139066508176 0.5602467537034060 0.4912712006701472 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac -0.0565705388181019 0.8909717141224376 0.4214183134016224 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac 0.4401462929984708 0.3929146171674776 0.4738023556955908 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac 0.4445896608311870 0.7236395775865091 0.4039494684270664 O
+    constrain_relaxation .true.
+    initial_charge        -2.000000
+atom_frac 0.4390532797349624 0.7265184497996674 0.5092124875585546 O
+    initial_charge        -2.000000
+atom_frac 0.4366231314131829 0.3900655204400992 0.5778201033823416 O
+    initial_charge        -2.000000
+atom_frac -0.0619368073252185 0.8933674884810267 0.5262239479008746 O
+    initial_charge        -2.000000
+atom_frac -0.0616062471664298 0.5839319569594204 0.5919205134248744 O
+    initial_charge        -2.000000
+atom_frac -0.0599293644681180 0.7195827747489533 0.5613492665162338 O
+    initial_charge        -2.000000
+atom_frac 0.4383239398014795 0.5580520192073960 0.5425601938634174 O
+    initial_charge        -2.000000
+atom_frac 0.4366233418396058 0.8900654017970449 0.5778192625381621 O
+    initial_charge        -2.000000
+atom_frac 0.4390532351829776 0.2265197903042769 0.5092127005686503 O
+    initial_charge        -2.000000
+atom_frac -0.0616060356379734 1.0839349394419726 0.5919204289409833 O
+    initial_charge        -2.000000
+atom_frac -0.0619369879272926 0.3933666520719987 0.5262241525890878 O
+    initial_charge        -2.000000
+atom_frac -0.0599293920767397 0.2195863608826913 0.5613494322086460 O
+    initial_charge        -2.000000
+atom_frac 0.4383242326788134 1.0580533721489460 0.5425605820724901 O
+    initial_charge        -2.000000

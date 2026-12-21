@@ -1,0 +1,21 @@
+cray-hdf5(3):ERROR:105: Unable to locate a modulefile for 'cray-hdf5/1.10.2.0'
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+Warning: Lapack routine DSTEDC failed, info=      109, Trying DSTEQR!
+
+real	130m31.430s
+user	0m3.289s
+sys	0m1.208s
+/lustre/home/ca-alogsdail/venv/fhi-aims/lib/python3.7/site-packages/ase/utils/__init__.py:41: FutureWarning: Please use atoms.cell.cellpar() instead
+  warnings.warn(warning)
+
+real	130m32.444s
+user	0m6.896s
+sys	0m1.490s

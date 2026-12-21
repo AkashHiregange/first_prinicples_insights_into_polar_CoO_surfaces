@@ -1,0 +1,22 @@
+          | Total time for total energy evaluation      :        9.437 s           5.021 s
+          | Total time NSC force correction             :        4.863 s           4.875 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:      189.002 MB (on task  0 after allocating d_wave)
+          |   Maximum:      201.954 MB (on task 15 after allocating d_wave)
+          |   Average:      199.005 MB
+          | Largest tracked array allocation:
+          |   Minimum:       46.841 MB (hamiltonian on task  0)
+          |   Maximum:       46.841 MB (hamiltonian on task  0)
+          |   Average:       46.841 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions

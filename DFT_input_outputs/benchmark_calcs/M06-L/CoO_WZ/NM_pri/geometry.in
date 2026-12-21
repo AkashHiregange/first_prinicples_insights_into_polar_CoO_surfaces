@@ -1,0 +1,12 @@
+lattice_vector 1.605000 -2.779942 0.000000
+lattice_vector 1.605000 2.779942 0.000000
+lattice_vector 0.000000 0.000000 5.240000
+
+atom_frac 0.666700 0.333300 0.500000 Co
+    initial_charge +2
+atom_frac 0.333300 0.666700 0.000000 Co
+    initial_charge +2
+atom_frac 0.666700 0.333300 0.125000 O
+    initial_charge -2
+atom_frac 0.333300 0.666700 0.625000 O
+    initial_charge -2

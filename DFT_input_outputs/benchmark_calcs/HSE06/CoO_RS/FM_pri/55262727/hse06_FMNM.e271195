@@ -1,0 +1,11 @@
+cray-hdf5(3):ERROR:105: Unable to locate a modulefile for 'cray-hdf5/1.10.2.0'
+
+real	615m12.102s
+user	0m0.902s
+sys	0m0.522s
+/lustre/home/ca-alogsdail/venv/fhi-aims/lib/python3.7/site-packages/ase/utils/__init__.py:41: FutureWarning: Please use atoms.cell.cellpar() instead
+  warnings.warn(warning)
+
+real	615m14.807s
+user	0m1.585s
+sys	0m0.768s

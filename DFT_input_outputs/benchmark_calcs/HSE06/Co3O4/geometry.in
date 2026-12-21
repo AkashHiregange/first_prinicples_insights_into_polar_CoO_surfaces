@@ -1,0 +1,124 @@
+lattice_vector 8.065000 0.000000 0.000000
+lattice_vector 0.000000 8.065000 0.000000
+lattice_vector 0.000000 0.000000 8.065000
+
+atom_frac 0.625000 0.625000 0.625000 Co
+    initial_charge +3
+atom_frac 0.625000 0.875000 0.875000 Co
+    initial_charge +3
+atom_frac 0.375000 0.875000 0.125000 Co
+    initial_charge +3
+atom_frac 0.375000 0.625000 0.375000 Co
+    initial_charge +3
+atom_frac 0.125000 0.375000 0.875000 Co
+    initial_charge +3
+atom_frac 0.875000 0.375000 0.125000 Co
+    initial_charge +3
+atom_frac 0.875000 0.125000 0.375000 Co
+    initial_charge +3
+atom_frac 0.625000 0.125000 0.125000 Co
+    initial_charge +3
+atom_frac 0.875000 0.875000 0.625000 Co
+    initial_charge +3
+atom_frac 0.875000 0.625000 0.875000 Co
+    initial_charge +3
+atom_frac 0.125000 0.875000 0.375000 Co
+    initial_charge +3
+atom_frac 0.625000 0.375000 0.375000 Co
+    initial_charge +3
+atom_frac 0.375000 0.125000 0.875000 Co
+    initial_charge +3
+atom_frac 0.375000 0.375000 0.625000 Co
+    initial_charge +3
+atom_frac 0.125000 0.625000 0.125000 Co
+    initial_charge +3
+atom_frac 0.125000 0.125000 0.625000 Co
+    initial_charge +3
+atom_frac 0.388000 0.388000 0.388000 O
+    initial_charge -2
+atom_frac 0.862000 0.638000 0.638000 O
+    initial_charge -2
+atom_frac 0.612000 0.112000 0.888000 O
+    initial_charge -2
+atom_frac 0.138000 0.862000 0.138000 O
+    initial_charge -2
+atom_frac 0.388000 0.112000 0.112000 O
+    initial_charge -2
+atom_frac 0.138000 0.638000 0.362000 O
+    initial_charge -2
+atom_frac 0.612000 0.388000 0.612000 O
+    initial_charge -2
+atom_frac 0.862000 0.862000 0.862000 O
+    initial_charge -2
+atom_frac 0.888000 0.612000 0.112000 O
+    initial_charge -2
+atom_frac 0.638000 0.138000 0.362000 O
+    initial_charge -2
+atom_frac 0.112000 0.888000 0.612000 O
+    initial_charge -2
+atom_frac 0.862000 0.362000 0.362000 O
+    initial_charge -2
+atom_frac 0.112000 0.112000 0.388000 O
+    initial_charge -2
+atom_frac 0.638000 0.862000 0.638000 O
+    initial_charge -2
+atom_frac 0.362000 0.638000 0.138000 O
+    initial_charge -2
+atom_frac 0.388000 0.612000 0.612000 O
+    initial_charge -2
+atom_frac 0.112000 0.388000 0.112000 O
+    initial_charge -2
+atom_frac 0.862000 0.138000 0.138000 O
+    initial_charge -2
+atom_frac 0.112000 0.612000 0.888000 O
+    initial_charge -2
+atom_frac 0.138000 0.362000 0.638000 O
+    initial_charge -2
+atom_frac 0.388000 0.888000 0.888000 O
+    initial_charge -2
+atom_frac 0.138000 0.138000 0.862000 O
+    initial_charge -2
+atom_frac 0.612000 0.612000 0.388000 O
+    initial_charge -2
+atom_frac 0.612000 0.888000 0.112000 O
+    initial_charge -2
+atom_frac 0.888000 0.112000 0.612000 O
+    initial_charge -2
+atom_frac 0.638000 0.638000 0.862000 O
+    initial_charge -2
+atom_frac 0.638000 0.362000 0.138000 O
+    initial_charge -2
+atom_frac 0.362000 0.138000 0.638000 O
+    initial_charge -2
+atom_frac 0.888000 0.388000 0.888000 O
+    initial_charge -2
+atom_frac 0.362000 0.862000 0.362000 O
+    initial_charge -2
+atom_frac 0.362000 0.362000 0.862000 O
+    initial_charge -2
+atom_frac 0.888000 0.888000 0.388000 O
+    initial_charge -2
+atom_frac 0.000000 0.000000 0.000000 Co
+    initial_moment +3
+    initial_charge +2
+atom_frac 0.250000 0.250000 0.250000 Co
+    initial_moment -3
+    initial_charge +2
+atom_frac 0.000000 0.500000 0.500000 Co
+    initial_moment +3
+    initial_charge +2
+atom_frac 0.750000 0.250000 0.750000 Co
+    initial_moment -3
+    initial_charge +2
+atom_frac 0.500000 0.000000 0.500000 Co
+    initial_moment +3
+    initial_charge +2
+atom_frac 0.250000 0.750000 0.750000 Co
+    initial_moment -3
+    initial_charge +2
+atom_frac 0.500000 0.500000 0.000000 Co
+    initial_moment +3
+    initial_charge +2
+atom_frac 0.750000 0.750000 0.250000 Co
+    initial_moment -3
+    initial_charge +2

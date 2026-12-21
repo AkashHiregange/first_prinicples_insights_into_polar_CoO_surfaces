@@ -1,0 +1,31 @@
+#!/bin/bash --login
+
+home=$(pwd)
+
+dir=$(ls -F)
+
+for i in $dir
+
+do
+
+    if [[ "$i" =~ .*/ ]]
+
+        then
+
+                echo $i
+
+                cd $i
+
+                qsub submission.script
+
+                cd $home
+
+        else
+
+                continue
+
+        fi
+
+done
+
+

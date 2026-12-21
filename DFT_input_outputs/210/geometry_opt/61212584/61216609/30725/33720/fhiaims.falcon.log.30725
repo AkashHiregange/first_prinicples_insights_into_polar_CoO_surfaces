@@ -1,0 +1,69 @@
+
+real	164m54.764s
+user	0m0.252s
+sys	0m1.343s
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 16:01:14  -963244.253020        0.0674
+
+real	113m48.332s
+user	0m0.195s
+sys	0m1.032s
+BFGS:    1 17:55:06  -963244.253787        0.0588
+ *** scf_solver: SCF cycle not converged.
+ 
+
+real	285m24.043s
+user	0m0.442s
+sys	0m2.649s
+          | Total time NSC force correction             :        3.735 s           3.749 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+          | Total time for matrix I/O                   :       34.242 s          37.714 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:      205.382 MB (on task  27 after allocating temp_ham_ovlp)
+          |   Maximum:      210.912 MB (on task 187 after allocating temp_ham_ovlp)
+          |   Average:      207.467 MB
+          | Largest tracked array allocation:
+          |   Minimum:       61.409 MB (hamiltonian on task   0)
+          |   Maximum:       61.409 MB (hamiltonian on task   0)
+          |   Average:       61.409 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 
+Traceback (most recent call last):
+  File "/shared/scratch/SCWF00007/c.c22076025/30725/input.py", line 48, in <module>
+    surface_opt.run(fmax=0.01)
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/optimize/optimize.py", line 269, in run
+    return Dynamics.run(self)
+           ^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/optimize/optimize.py", line 156, in run
+    for converged in Dynamics.irun(self):
+  File "/shared/home1/c.c22076025/carmm/carmm/utils/save_wavefunction_prev_step.py", line 49, in irun
+    self.log()
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/optimize/optimize.py", line 283, in log
+    forces = self.atoms.get_forces()
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/atoms.py", line 788, in get_forces
+    forces = self._calc.get_forces(self)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/aims.py", line 646, in get_forces
+    return FileIOCalculator.get_forces(self, atoms)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/abc.py", line 23, in get_forces
+    return self.get_property('forces', atoms)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/calculator.py", line 737, in get_property
+    self.calculate(atoms, [name], system_changes)
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/calculator.py", line 940, in calculate
+    self.read_results()
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/aims.py", line 508, in read_results
+    raise RuntimeError('FHI-aims did not converge!\n' +
+RuntimeError: FHI-aims did not converge!
+The last lines of output are printed above and should give an indication why.

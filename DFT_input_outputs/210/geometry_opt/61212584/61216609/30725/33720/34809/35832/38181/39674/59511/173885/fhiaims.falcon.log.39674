@@ -1,0 +1,89 @@
+
+real	1m19.008s
+user	0m0.019s
+sys	0m0.074s
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 16:53:28  -963244.255483        0.0474
+
+real	1m27.902s
+user	0m0.022s
+sys	0m0.069s
+BFGS:    1 16:55:01  -963244.255784        0.0471
+
+real	3m40.953s
+user	0m0.017s
+sys	0m0.105s
+BFGS:    2 16:58:45  -963244.259824        0.1466
+
+real	2m30.705s
+user	0m0.013s
+sys	0m0.093s
+BFGS:    3 17:01:20  -963244.261222        0.0850
+
+real	1m58.378s
+user	0m0.017s
+sys	0m0.083s
+BFGS:    4 17:03:22  -963244.261873        0.0689
+
+real	3m9.925s
+user	0m0.023s
+sys	0m0.087s
+BFGS:    5 17:06:35  -963244.263730        0.0525
+ *** scf_solver: SCF cycle not converged.
+ 
+
+real	173m34.792s
+user	0m0.309s
+sys	0m2.223s
+          | Total time NSC force correction             :        2.694 s           2.704 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+          | Total time for matrix I/O                   :       16.919 s          14.932 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:      173.755 MB (on task   7 after allocating temp_ham_ovlp)
+          |   Maximum:      176.255 MB (on task  10 after allocating temp_ham_ovlp)
+          |   Average:      175.482 MB
+          | Largest tracked array allocation:
+          |   Minimum:       61.481 MB (hamiltonian on task   0)
+          |   Maximum:       61.481 MB (hamiltonian on task   0)
+          |   Average:       61.481 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 
+Traceback (most recent call last):
+  File "/shared/scratch/SCWF00007/c.c22076025/39674/input.py", line 52, in <module>
+    surface_opt.run(fmax=0.01)
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/optimize/optimize.py", line 269, in run
+    return Dynamics.run(self)
+           ^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/optimize/optimize.py", line 156, in run
+    for converged in Dynamics.irun(self):
+  File "/shared/home1/c.c22076025/carmm/carmm/utils/save_wavefunction_prev_step.py", line 49, in irun
+    self.log()
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/optimize/optimize.py", line 283, in log
+    forces = self.atoms.get_forces()
+             ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/atoms.py", line 788, in get_forces
+    forces = self._calc.get_forces(self)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/aims.py", line 646, in get_forces
+    return FileIOCalculator.get_forces(self, atoms)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/abc.py", line 23, in get_forces
+    return self.get_property('forces', atoms)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/calculator.py", line 737, in get_property
+    self.calculate(atoms, [name], system_changes)
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/calculator.py", line 940, in calculate
+    self.read_results()
+  File "/shared/home1/c.c22076025/vegpu/lib/python3.11/site-packages/ase/calculators/aims.py", line 508, in read_results
+    raise RuntimeError('FHI-aims did not converge!\n' +
+RuntimeError: FHI-aims did not converge!
+The last lines of output are printed above and should give an indication why.

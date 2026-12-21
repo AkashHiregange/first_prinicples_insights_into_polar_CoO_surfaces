@@ -1,0 +1,9 @@
+cray-hdf5(3):ERROR:105: Unable to locate a modulefile for 'cray-hdf5/1.10.2.0'
+  File "input.py", line 49
+    compute_forces=True,
+                 ^
+SyntaxError: invalid syntax
+
+real	0m0.095s
+user	0m0.032s
+sys	0m0.019s

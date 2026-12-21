@@ -1,0 +1,6 @@
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 23:39:18  -959139.572759        3.0889
+BFGS:    1 01:16:19  -959139.807696        2.6943
+-959139.807695843

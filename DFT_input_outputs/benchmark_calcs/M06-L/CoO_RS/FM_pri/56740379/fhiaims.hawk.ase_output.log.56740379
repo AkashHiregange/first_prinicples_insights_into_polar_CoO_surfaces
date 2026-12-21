@@ -1,0 +1,11 @@
+      Step     Time          Energy         fmax
+BFGS:    0 16:54:08   -40127.126289        0.2577
+BFGS:    1 17:19:53   -40127.127727        0.0019
+from the .xyz file
+ Total energy: -40127.1277270646
+ Cell Volume: 19.205383343631524
+ Cell parameters: [ 3.00592725  3.00593548  3.00593592 59.99983083 60.00009374 60.00011838]
+from the .traj file
+ Total energy: -40127.1277270646
+ Cell Volume: 19.205383343631524
+ Cell parameters: [ 3.00592725  3.00593548  3.00593592 59.99983083 60.00009374 60.00011838]

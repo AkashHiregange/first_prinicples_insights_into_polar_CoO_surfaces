@@ -1,0 +1,485 @@
+
+real	81m16.685s
+user	0m0.063s
+sys	0m0.775s
+Set PMI library path to  /usr/lib64/libpmi.so
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 00:13:07  -963249.764103        0.1762
+
+real	194m45.412s
+user	0m0.148s
+sys	0m1.465s
+BFGS:    1 03:27:52  -963249.765811        0.1616
+
+real	149m42.993s
+user	0m0.169s
+sys	0m0.795s
+BFGS:    2 05:57:36  -963249.770903        0.0723
+
+real	100m55.269s
+user	0m0.120s
+sys	0m0.553s
+BFGS:    3 07:38:31  -963249.771326        0.0733
+
+real	130m44.322s
+user	0m0.130s
+sys	0m0.789s
+BFGS:    4 09:49:16  -963249.772708        0.0581
+
+real	170m10.443s
+user	0m0.163s
+sys	0m1.059s
+BFGS:    5 12:39:27  -963249.772964        0.0586
+
+real	118m50.668s
+user	0m0.143s
+sys	0m0.606s
+BFGS:    6 14:38:18  -963249.773702        0.0511
+
+real	122m40.287s
+user	0m0.118s
+sys	0m0.695s
+BFGS:    7 16:40:58  -963249.774166        0.0551
+
+real	126m11.980s
+user	0m0.175s
+sys	0m0.635s
+BFGS:    8 18:47:17  -963249.774468        0.0417
+
+real	115m17.248s
+user	0m0.131s
+sys	0m0.585s
+BFGS:    9 20:42:34  -963249.774610        0.0346
+
+real	142m23.281s
+user	0m0.122s
+sys	0m1.054s
+BFGS:   10 23:04:58  -963249.774772        0.0326
+
+real	159m11.328s
+user	0m0.139s
+sys	0m0.961s
+BFGS:   11 01:44:09  -963249.774934        0.0316
+
+real	128m12.077s
+user	0m0.139s
+sys	0m0.841s
+BFGS:   12 03:52:22  -963249.775094        0.0318
+
+real	184m37.261s
+user	0m0.170s
+sys	0m1.174s
+BFGS:   13 06:56:59  -963249.775205        0.0362
+
+real	118m51.611s
+user	0m0.127s
+sys	0m0.670s
+BFGS:   14 08:55:51  -963249.775369        0.0348
+srun: Job step aborted: Waiting up to 32 seconds for job step to finish.
+slurmstepd-cca0035: error: *** STEP 951179.15 ON cca0035 CANCELLED AT 2026-12-04T10:52:07 DUE TO TIME LIMIT ***
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+No error*** stack smashing detected ***: terminated
+forrtl: severe (174): SIGSEGV, segmentation fault occurred
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred
+Image              PC                Routine            Line        Source             
+libc.so.6          0000155543A3FB30  Unknown               Unknown  Unknown
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+forrtl: error (78): process killed (SIGTERM)
+Image              PC                Routine            Line        Source             
+No errorcorrupted double-linked list
+forrtl: severe (174): SIGSEGV, segmentation fault occurred
+Image              PC                Routine            Line        Source             
+No errorforrtl: severe (174): SIGSEGV, 
+No error*** stack smashing detected ***: terminated
+forrtl: severe (174): SIGSEGV, segmentation fault occurred
+Image              PC                Routine            Line        Source             
+No error*** stack smashing detected ***: terminated
+forrtl: severe (174): SIGSEGV, segmentation fault occurred
+No errordouble free or corruption (out)
+No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred
+No errorforrtl: severe (174): SIGSEGV, segmentation fault occurred
+forrtl: severe (174): SIGSEGV, segmentation fault occurred
+No error*** stack smashing detected ***: terminated

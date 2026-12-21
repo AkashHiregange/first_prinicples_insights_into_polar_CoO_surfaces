@@ -1,0 +1,12 @@
+
+real	6m41.503s
+user	0m0.059s
+sys	0m0.157s
+/shared/home1/c.c22076025/venv_rome/lib/python3.11/site-packages/ase/utils/__init__.py:62: FutureWarning: Please use atoms.cell.cellpar() instead
+  warnings.warn(warning)
+Set PMI library path to  /usr/lib64/libpmi.so
+There could be vacuum in these axes ['x' 'y'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+ Total energy with tighter convergence criteria: -80242.7661774317
+ Cell Volume: 38.94604358875447
+ Cell parameters: [ 5.21913985  5.21917757  5.20952092 33.68179879 33.6793158  33.7746379 ]

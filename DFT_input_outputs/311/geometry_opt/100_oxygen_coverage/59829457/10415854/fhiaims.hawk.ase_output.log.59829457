@@ -1,0 +1,58 @@
+There could be vacuum in these axes ['z'] , but they are also periodic.
+If you don't want the model to be treated as periodic in these dimensions, set pbc for these axes to false, or check if k point sampling is actually 1 in these dimensions
+      Step     Time          Energy         fmax
+BFGS:    0 07:07:36  -443536.069282        3.7744
+BFGS:    1 09:07:41  -443536.439470        3.2213
+BFGS:    2 11:04:29  -443537.097770        0.8630
+BFGS:    3 12:54:40  -443537.117866        0.8418
+BFGS:    4 14:29:40  -443537.191943        0.3665
+BFGS:    5 15:56:33  -443537.201044        0.3661
+BFGS:    6 18:02:31  -443537.208125        0.2970
+BFGS:    7 19:29:09  -443537.221929        0.2075
+BFGS:    8 21:00:30  -443537.223896        0.1902
+BFGS:    9 22:31:34  -443537.229032        0.1221
+BFGS:   10 00:15:42  -443537.231221        0.1044
+BFGS:   11 01:58:08  -443537.232341        0.0763
+BFGS:   12 03:12:43  -443537.232862        0.0734
+BFGS:   13 04:53:37  -443537.233695        0.0804
+BFGS:   14 06:40:54  -443537.234612        0.0776
+BFGS:   15 08:39:05  -443537.235538        0.0798
+BFGS:   16 10:28:54  -443537.236232        0.0789
+BFGS:   17 11:54:27  -443537.236965        0.0645
+BFGS:   18 13:21:31  -443537.237681        0.0648
+BFGS:   19 14:55:38  -443537.238248        0.0674
+BFGS:   20 16:09:25  -443537.238595        0.0585
+BFGS:   21 17:49:29  -443537.238892        0.0398
+BFGS:   22 19:19:37  -443537.239159        0.0394
+BFGS:   23 21:00:51  -443537.239352        0.0274
+BFGS:   24 01:08:06  -443537.220675        0.0248
+BFGS:   25 02:36:14  -443537.239486        0.0213
+BFGS:   26 04:31:50  -443537.239525        0.0217
+BFGS:   27 06:12:19  -443537.239644        0.0244
+BFGS:   28 07:47:13  -443537.239714        0.0224
+BFGS:   29 10:01:23  -443537.239774        0.0239
+BFGS:   30 11:22:30  -443537.239860        0.0273
+BFGS:   31 12:43:11  -443537.239928        0.0233
+BFGS:   32 13:57:48  -443537.240021        0.0174
+BFGS:   33 15:29:27  -443537.240056        0.0177
+BFGS:   34 16:46:15  -443537.240102        0.0167
+          | Total time NSC force correction             :        2.620 s           2.627 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+          | Total time for matrix I/O                   :        5.965 s           0.000 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:      141.749 MB (on task 110 after allocating d_wave)
+          |   Maximum:      150.808 MB (on task  55 after allocating d_wave)
+          |   Average:      146.206 MB
+          | Largest tracked array allocation:
+          |   Minimum:       32.053 MB (hamiltonian on task   0)
+          |   Maximum:       32.053 MB (hamiltonian on task   0)
+          |   Average:       32.053 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.
+ 

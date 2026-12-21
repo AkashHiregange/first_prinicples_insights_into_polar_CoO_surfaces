@@ -1,0 +1,24 @@
+      Step     Time          Energy         fmax
+BFGS:    0 18:33:20   -80265.399196        1.5361
+BFGS:    1 19:06:13   -80265.401561        1.3690
+BFGS:    2 19:39:21   -80265.417288        0.1389
+          | Total time for Hartree multipole update     :        1.510 s           1.595 s
+          | Total time for Hartree multipole sum        :       67.195 s          67.224 s
+          | Total time for total energy evaluation      :        1.977 s           1.607 s
+          | Total time for scaled ZORA corrections      :        0.000 s           0.000 s
+
+          Partial memory accounting:
+          | Residual value for overall tracked memory usage across tasks:     0.000000 MB (should be 0.000000 MB)
+          | Peak values for overall tracked memory usage:
+          |   Minimum:       45.309 MB (on task  29 after allocating wave)
+          |   Maximum:       49.428 MB (on task  13 after allocating wave)
+          |   Average:       46.494 MB
+          | Largest tracked array allocation:
+          |   Minimum:       14.741 MB (hamiltonian_shell on task  29)
+          |   Maximum:       17.396 MB (hamiltonian_shell on task  13)
+          |   Average:       15.514 MB
+          Note:  These values currently only include a subset of arrays which are explicitly tracked.
+          The "true" memory usage will be greater.
+
+------------------------------------------------------------
+ *** scf_solver: SCF cycle not converged.

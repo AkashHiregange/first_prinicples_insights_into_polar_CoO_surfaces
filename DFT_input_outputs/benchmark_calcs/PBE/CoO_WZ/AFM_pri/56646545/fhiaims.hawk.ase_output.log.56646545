@@ -1,0 +1,25 @@
+You are using i-Pi based socket connectivity between ASE and FHI-aims.
+The communicated energy in Hartree units will be converted to eV in ASE and not FHI-aims.
+The eV/Hartree unit in FHI-aims is given by CODATA 2002 (Web Version 4.0 2003-12-09), Peter J. Mohr, Barry N. Taylor
+ASE uses CODATA 2014, thus the energy in eV from ASE and the FHI-aims outputs will differ.
+Please be consistent in the unit conversion for data analysis!
+You can turn off this message by setting 'codata_warning' keyword to False.
+      Step     Time          Energy         fmax
+BFGS:    0 19:11:36  -160487.444426        2.7283
+BFGS:    1 19:19:02  -160487.455414        2.5532
+BFGS:    2 19:24:29  -160487.472965        1.4357
+BFGS:    3 19:29:42  -160487.480472        0.5412
+BFGS:    4 19:34:44  -160487.482987        0.0839
+BFGS:    5 19:39:23  -160487.483173        0.0482
+BFGS:    6 19:46:24  -160487.483695        0.1134
+BFGS:    7 19:51:20  -160487.483991        0.0729
+BFGS:    8 19:55:43  -160487.484057        0.0145
+BFGS:    9 19:59:41  -160487.484058        0.0025
+from the .xyz file
+ Total energy: -160487.4840582873
+ Cell Volume: 92.16692353584382
+ Cell parameters: [ 3.20145537  5.28517296  5.44713871 90.00000064 90.00090742 90.00000007]
+from the .traj file
+ Total energy: -160487.4840582873
+ Cell Volume: 92.16692353584382
+ Cell parameters: [ 3.20145537  5.28517296  5.44713871 90.00000064 90.00090742 90.00000007]
